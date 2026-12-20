@@ -1,73 +1,38 @@
-#datasets too big for git
+# Datasets too big for git (place them under data/ to rerun the notebooks)
 ChatGPT_Tweets_Dataset_Full.csv
+codingFiltered_ChatGPT_Tweets_Dataset_Full.csv
 companies-2023-q4-sm.csv
-codingFiltered_ChatGPT_Tweets_Dataset_Full.csv
-objects_unique_values.txt
 filtered_df.csv
-codingFiltered_ChatGPT_Tweets_Dataset_Full.csv
-wordsInTheDatasetWordNoccurrences.pickle
+objects_unique_values.txt
 subjects_unique_values.txt
+wordsInTheDatasetWordNoccurrences.pickle
 
-
-# History files
-.Rhistory
-.Rapp.history
-
-# Session Data files
-.RData
-.RDataTmp
-
-# User-specific files
-.Ruserdata
-
-# Example code in package build process
-*-Ex.R
-
-# Output files from R CMD build
-/*.tar.gz
-
-# Output files from R CMD check
-/*.Rcheck/
-
-# RStudio files
-.Rproj.user/
-
-# produced vignettes
-vignettes/*.html
-vignettes/*.pdf
-
-# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+# Secrets (API keys belong here, not in notebooks)
+.env
+.Renviron
 .httr-oauth
 
-# knitr and R markdown default cache directories
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# R / RStudio
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
 *_cache/
 /cache/
-
-# Temporary files created by R markdown
 *.utf8.md
 *.knit.md
-
-# R Environment Variables
-.Renviron
-
-# pkgdown site
-docs/
-
-# translation temp files
-po/*~
-
-# RStudio Connect folder
 rsconnect/
 
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-!.vscode/*.code-snippets
-
-# Local History for Visual Studio Code
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
 .history/
-
-# Built Visual Studio Code Extensions
-*.vsix
+.claude/
