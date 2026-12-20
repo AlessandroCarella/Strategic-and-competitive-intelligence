@@ -2,7 +2,7 @@ import json
 import os
 from os import path
 
-folderPath = path.join(os.getcwd(), "data gathering", "question 1", "reddit")
+folderPath = path.join(os.getcwd(), "data", "question 1", "reddit")
 
 with open (path.join(folderPath, "companies dictionary.json"), "r") as f:
     filtered_dict = dict(json.load(f))
